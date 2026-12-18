@@ -1,75 +1,154 @@
-### Hi there 👋
+<div align="center">
 
 # Sanghoon Lee
-## Vision
-We want to lead the 4th industrial revolution with our mechatronics solutions.
+
+### Multidisciplinary Systems Architect
+
+**AI-Native Engineer | Engineering Educator | Creative Technologist**
+
+*Think in First Principles. Design with Intent. Engineer with Discipline. Prove with Evidence.*
+
+**From silicon to intelligence, from architecture to experience.**
 
 ![profile views](https://komarev.com/ghpvc/?username=silenc3502&color=blue)  
 
-## 에디로봇아카데미
-
-카페주소: https://cafe.naver.com/eddicorp  
-유튜브: https://www.youtube.com/channel/UCaYlgiL6pS2N5pxnXXd_6-w  
-
-## My Skill
-
-<div>
-
-<img src="https://img.shields.io/badge/C-2496ED?style=for-the-badge&logo=C&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-2496ED?style=for-the-badge&logo=C%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/Go-2496ED?style=for-the-badge&logo=Go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rust-a80022?style=for-the-badge&logo=Rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/Verilog-000000?style=for-the-badge&logo=Verilog&logoColor=white"/>
-<img src="https://img.shields.io/badge/HLS-000000?style=for-the-badge&logo=HLS&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-f4d159?style=for-the-badge&logo=JavaScript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firmware-000000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux_Kernel-000000?style=for-the-badge&logo=Linux&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Java-a80022?style=for-the-badge&logo=Java&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Kotlin-662a81?style=for-the-badge&logo=Kotlin&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Spring Boot-f4d159?style=for-the-badge&logo=Spring Boot&logoColor=181717"/>
-<img src="https://img.shields.io/badge/JPA-9916ec?style=for-the-badge&logo=JPA&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=Vue.js&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=Flutter&logoColor=ffffff"/> 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=ffffff"/>
-<br/> 
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Jupyter Notebook-F37626?style=for-the-badge&logo=Jupyter&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/IntelliJ IDEA-000000?style=for-the-badge&logo=IntelliJ IDEA&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Android Studio-3DDC84?style=for-the-badge&logo=Android Studio&logoColor=ffffff"/>
-<br/> 
-<img src="https://img.shields.io/badge/GitHub-a3a3a3?style=for-the-badge&logo=GitHub&logoColor=181717"/>
-<img src="https://img.shields.io/badge/GitKraken-179287?style=for-the-badge&logo=GitKraken&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/GitHubDesktop-662a81?style=for-the-badge&logo=GitHub&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=Slack&logoColor=ffffff"/>
-  
 </div>
 
-### ✨ Github stats
+## Beyond Technology
+
+I build systems across the boundaries of hardware, software, artificial intelligence, and human experience.
+
+I am interested not only in how things work, but in why they work, under which conditions they remain valid, and how they can evolve without losing their integrity.
+
+My approach connects first-principles reasoning, domain modeling, architectural governance, experimental verification, and creative engineering. Technology is a means, not the objective. The objective is to solve meaningful problems and build systems whose behavior can be understood, controlled, and verified.
+
+## Engineering Philosophy
+
+| Principle | What it means in practice |
+| :--- | :--- |
+| **First Principles** | Understand the underlying mechanisms before accepting an abstraction or convention. |
+| **Problem Before Solution** | Define the problem, intended outcome, and success criteria before choosing a technology. |
+| **Domain Before Implementation** | Make domain concepts, responsibilities, invariants, and boundaries explicit. |
+| **Architecture as Governance** | Turn architectural decisions into enforceable contracts, constraints, and quality gates. |
+| **Evidence Over Assumptions** | Test hypotheses, measure behavior, compare alternatives, and reproduce results. |
+| **Human Behavior Over Intentions** | Evaluate experiences through observable user behavior, cognitive flow, and interaction friction. |
+| **AI as an Engineering System** | Govern AI agents through explicit context, execution boundaries, verification, and human judgment. |
+| **Controlled Evolution** | Improve systems continuously without compromising correctness, consistency, or maintainability. |
+| **Intellectual Independence** | Question established methods, including my own, when evidence demands a better explanation. |
+
+## Engineering Domains
+
+| Domain | Areas of practice and exploration |
+| :--- | :--- |
+| **System Architecture** | Strategic and Tactical DDD, domain modeling, modular and distributed systems, architectural contracts, dependency governance |
+| **AI-Native Engineering** | Agent workflows, context engineering, harness engineering, evaluation pipelines, automated verification |
+| **Embedded & Hardware Engineering** | MCU, DSP, FPGA, firmware, Linux kernel, device drivers, real-time systems, digital logic, hardware-software integration |
+| **Applied AI & Robotics** | On-device and edge AI, computer vision, model deployment, sensing, control, robotics, autonomous systems |
+| **Full-Stack Engineering** | Web and mobile applications, APIs, data modeling, integration, deployment, and operations |
+| **Game & Graphics Engineering** | Game rules and simulation, 2D/3D hybrid rendering, real-time graphics, interaction design, asset pipelines |
+| **Quality & Reliability Engineering** | Automated tests, architecture verification, benchmarks, regression analysis, quality gates, reproducible experiments |
+| **Product & UX Engineering** | Problem discovery, hypothesis validation, KPI design, user journeys, behavioral analysis, cognitive flow |
+| **Creative Technology** | AI-assisted 3D generation, music, sound design, visual storytelling, and audiovisual production |
+| **Engineering Education** | First-principles learning, experimental reasoning, technical decision-making, and project-based system design |
+
+## Languages & Technology Ecosystem
+
+### Programming Languages
+
+[![Programming Languages](https://skillicons.dev/icons?i=c,cpp,go,rust,py,java,kotlin,js,ts,cs,dart&theme=dark&perline=11)](https://skillicons.dev)
+
+C, Modern C++, Go, Rust, Python, Java, Kotlin, JavaScript, TypeScript, C# (Unity), Dart (Flutter), Verilog, SQL
+
+### Frontend & Mobile Engineering
+
+[![Frontend and Mobile](https://skillicons.dev/icons?i=html,css,react,nextjs,vue,nuxtjs,svelte,flutter&theme=dark&perline=11)](https://skillicons.dev)
+
+HTML, CSS, React, Next.js, Vue.js, Nuxt, Svelte, Flutter
+
+### Backend & Data Engineering
+
+[![Backend and Data](https://skillicons.dev/icons?i=spring,flask,mysql&theme=dark&perline=11)](https://skillicons.dev)
+
+Spring, Spring Boot, Flask, JPA, Boost, MySQL
+
+### Embedded & Hardware Engineering
+
+[![Embedded and Hardware](https://skillicons.dev/icons?i=linux&theme=dark&perline=11)](https://skillicons.dev)
+
+MCU, DSP, FPGA, Verilog, HLS, Firmware, Linux Kernel, Embedded Linux, Device Drivers, Real-Time Systems
+
+### AI, Computer Vision & Robotics
+
+[![AI and Computer Vision](https://skillicons.dev/icons?i=opencv&theme=dark&perline=11)](https://skillicons.dev)
+
+On-Device AI, Edge AI, Computer Vision, OpenCV, AI Agents, ComfyUI, TRELLIS
+
+### Game, Graphics & Creative Engineering
+
+[![Game and Graphics](https://skillicons.dev/icons?i=unreal,unity,threejs,blender&theme=dark&perline=11)](https://skillicons.dev)
+
+Unreal Engine, Unity, Three.js, WebGL, Blender, Suno, Higgsfield, FFmpeg, AI-Assisted Asset & Media Workflows
+
+### Engineering Infrastructure & Development Tools
+
+[![Engineering Infrastructure](https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,idea,androidstudio,notion&theme=dark&perline=11)](https://skillicons.dev)
+
+Git, GitHub, GitHub Actions, Docker, CI/CD, Automated Testing, VS Code, IntelliJ IDEA, Android Studio, Jupyter Notebook, GitHub Desktop, GitKraken, Notion, Slack
+
+### Research & Curriculum Interests
+
+Robotics middleware and autonomous systems (ROS 2, micro-ROS, SLAM, Nav2), real-time media (GStreamer, WebRTC, RTP/RTSP), edge AI optimization, industrial anomaly detection, RAG, distributed services, and cloud-native engineering.
+
+## How I Engineer
+
+```mermaid
+flowchart TD
+    A[Problem and Intended Outcome] --> B[First Principles and Domain Understanding]
+    B --> C[Hypotheses and Alternative Designs]
+    C --> D[Architecture and Explicit Contracts]
+    D --> E[Implementation and AI-Assisted Execution]
+    E --> F[Experiments, Tests and Quality Gates]
+    F --> G{Evidence Supports the Outcome?}
+    G -->|Yes| H[Controlled Integration and Evolution]
+    G -->|No| C
+    H --> I[Observe Actual System and User Behavior]
+    I --> A
+```
+
+A result is meaningful only in relation to the criteria by which it is evaluated. A metric should describe an outcome, not become the objective itself.
+
+## Engineering Education
+
+### EDDI Robot Academy (에디로봇아카데미)
+
+I value education that develops independent judgment rather than dependence on tools, instructions, or established answers.
+
+The goal is to help engineers understand why a system behaves as it does, define problems for themselves, evaluate competing hypotheses, and defend their decisions with evidence.
+
+[Community](https://cafe.naver.com/eddicorp) | [YouTube](https://www.youtube.com/channel/UCaYlgiL6pS2N5pxnXXd_6-w)
+
+## Engineering Activity
 
 <div align="center">
 
-![Sanghoon's Github stats](https://github-readme-stats.vercel.app/api?username=silenc3502&theme=chartreuse-dark&show_icons=true&count_private=true&include_all_commits=true)
-![Top Languages Card](https://github-readme-stats.vercel.app/api/top-langs/?username=silenc3502&theme=chartreuse-dark)
+### Contribution Overview
 
-![trophy](https://github-profile-trophy.vercel.app/?username=silenc3502&theme=gitdimmed&column=7)
-  
+[![Contribution Overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+
+### Development Statistics
+
+[![Development Statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+[![Productive Time (UTC+9)](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=silenc3502&theme=transparent&utcOffset=9)](https://github.com/silenc3502)
+
+### Language Distribution
+
+[![Repositories per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=silenc3502&theme=transparent&layout=compact&hide_border=true)](https://github.com/silenc3502)
+
+### Development Consistency
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=silenc3502&theme=transparent&hide_border=true)](https://github.com/silenc3502)
+
 </div>
-
-<!--
-**silenc3502/silenc3502** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
