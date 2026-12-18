@@ -129,26 +129,33 @@ The goal is to help engineers understand why a system behaves as it does, define
 
 ## Engineering Activity
 
-<div align="center">
+<h3 align="center">Contribution Overview</h3>
 
-### Contribution Overview
+<p align="center">
+<a href="https://github.com/silenc3502"><img alt="Contribution Overview" width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=silenc3502&amp;theme=transparent" /></a>
+</p>
 
-[![Contribution Overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+<h3 align="center">Development Statistics</h3>
 
-### Development Statistics
+<p align="center">
+<a href="https://github.com/silenc3502"><img alt="Development Statistics" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=silenc3502&amp;theme=transparent" /></a>
+<a href="https://github.com/silenc3502"><img alt="Productive Time (UTC+9)" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=silenc3502&amp;theme=transparent&amp;utcOffset=9" /></a>
+</p>
 
-[![Development Statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
-[![Productive Time (UTC+9)](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=silenc3502&theme=transparent&utcOffset=9)](https://github.com/silenc3502)
+<h3 align="center">Language Distribution</h3>
 
-### Language Distribution
+<p align="center">
+<a href="https://github.com/silenc3502"><img alt="Repositories per Language" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=silenc3502&amp;theme=transparent" /></a>
+<a href="https://github.com/silenc3502"><img alt="Most Commit Language" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=silenc3502&amp;theme=transparent" /></a>
+</p>
 
-[![Repositories per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
-[![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=silenc3502&theme=transparent)](https://github.com/silenc3502)
+<p align="center">
+<a href="https://github.com/silenc3502"><img alt="Most Used Languages" width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silenc3502&amp;theme=transparent&amp;layout=compact&amp;hide_border=true&amp;card_width=720&amp;langs_count=12" /></a>
+</p>
 
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=silenc3502&theme=transparent&layout=compact&hide_border=true)](https://github.com/silenc3502)
+<h3 align="center">Development Consistency</h3>
 
-### Development Consistency
+<p align="center">
+<a href="https://github.com/silenc3502"><img alt="GitHub Streak" width="98%" src="https://streak-stats.demolab.com/?user=silenc3502&amp;theme=transparent&amp;hide_border=true&amp;card_width=720" /></a>
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=silenc3502&theme=transparent&hide_border=true)](https://github.com/silenc3502)
-
-</div>
